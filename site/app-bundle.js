@@ -226,7 +226,7 @@ function AboutPage({
     className: "about-wrap"
   }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("img", {
     className: "about-photo",
-    src: 'photos/' + encodeURIComponent('profile.png'),
+    src: 'photos/' + encodeURIComponent('profile.jpg'),
     alt: "松田恵美"
   })), /*#__PURE__*/React.createElement("div", {
     className: "about-text"
