@@ -211,7 +211,7 @@ function AboutPage({ setPage }) {
           <div>
             <img
               className="about-photo"
-              src={'photos/' + encodeURIComponent('DSC_5045.jpg')}
+              src={'photos/' + encodeURIComponent('profile.png')}
               alt="松田恵美"
             />
           </div>
