@@ -230,7 +230,14 @@ function AboutPage({
     alt: "松田恵美"
   })), /*#__PURE__*/React.createElement("div", {
     className: "about-text"
-  }, /*#__PURE__*/React.createElement("h2", null, "松田 恵美"), /*#__PURE__*/React.createElement("p", null, "東京を拠点に活動するフォトグラファー。 プロフォトグラファー歴約16年。"), /*#__PURE__*/React.createElement("p", null, "四季折々の富山の風景を中心に、立山連峰、海岸線、 里山、町並みなど富山の多彩な表情を撮り続けています。"), /*#__PURE__*/React.createElement("p", null, "春の桜並木、夏の緑鮮やかな田園、秋の紅葉、 そして冬の雪景色と立山連峰—— 富山の美しさを世界に伝えることをテーマに活動しています。"), /*#__PURE__*/React.createElement("p", {
+  }, /*#__PURE__*/React.createElement("h2", null, "松田 恵美"), /*#__PURE__*/React.createElement("p", null, "富山県生まれ。2008年に写真を学ぶため上京し、2010年からプロとして活動。プロフォトグラファー歴17年。現在は東京を拠点に、離れて暮らす故郷・富山の風景を撮り続けています。"), /*#__PURE__*/React.createElement("p", null, "立山連峰、海岸線、里山、町並み。生まれ育った土地を離れて気づいた、富山の光と季節を記録しています。"), /*#__PURE__*/React.createElement("p", null, "写真に写らない富山の記憶は、", /*#__PURE__*/React.createElement("a", {
+    href: "https://note.com/mm_photo",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    style: {
+      color: 'var(--accent)'
+    }
+  }, "note"), "でエッセイとともに綴っています。"), /*#__PURE__*/React.createElement("p", {
     style: {
       marginTop: 32
     }
@@ -1190,35 +1197,35 @@ function PhotosPage() {
 // ── Site App ─────────────────────────────────────────────────────
 
 const NOTE_STATIC = [{
-  title: '帰省の車窓｜距離と時間',
-  date: '2026年7月6日',
-  link: 'https://note.com/mm_photo/n/nc9f474f2a69b',
-  thumb: 'https://assets.st-note.com/production/uploads/images/283546234/rectangle_large_type_2_66da74cf84710643bccb7389ac99f8f9.jpeg?width=800'
+  title: 'どちらも大事だった｜選び続ける',
+  date: '2026年12月14日',
+  link: 'https://note.com/mm_photo/n/naf997261a755',
+  thumb: 'https://assets.st-note.com/production/uploads/images/349470786/rectangle_large_type_2_47ad5f8de3328738f3e6f3a1fd1dae97.jpeg?width=800'
 }, {
-  title: '原点と旅立ち｜実家という場所',
-  date: '2026年6月15日',
-  link: 'https://note.com/mm_photo/n/n2331310be20f',
-  thumb: 'https://assets.st-note.com/production/uploads/images/283532709/rectangle_large_type_2_4056f650580e80b83989f430cc579ee3.jpeg?width=800'
+  title: '怒ってしまった日｜未熟な自分',
+  date: '2026年11月30日',
+  link: 'https://note.com/mm_photo/n/n1b38f6061bdd',
+  thumb: 'https://assets.st-note.com/production/uploads/images/342618444/rectangle_large_type_2_5c3ce8ff898ce977df79a291384d3d26.jpeg?width=800'
 }, {
-  title: '父の背中｜いつでも味方だった',
-  date: '2026年6月1日',
-  link: 'https://note.com/mm_photo/n/nc4e28fd9843f',
-  thumb: 'https://assets.st-note.com/production/uploads/images/277550835/rectangle_large_type_2_7541ebaa6225963523de054669ec4245.jpeg?width=800'
+  title: '同じ家で、違う山を登る｜夫婦の距離',
+  date: '2026年11月17日',
+  link: 'https://note.com/mm_photo/n/nda2dd978299d',
+  thumb: 'https://assets.st-note.com/production/uploads/images/337094238/rectangle_large_type_2_0b5dee79c1cae28ac04e2b8838ab2f90.jpeg?width=800'
 }, {
-  title: '風の抜ける夏｜夏の記憶',
-  date: '2026年5月19日',
-  link: 'https://note.com/mm_photo/n/ne5e1de020259',
-  thumb: 'https://assets.st-note.com/production/uploads/images/277508236/rectangle_large_type_2_5c8c959093d006850f0af0ef6f154996.jpeg?width=800'
+  title: '泣き声と締切｜分断と重なり',
+  date: '2026年11月5日',
+  link: 'https://note.com/mm_photo/n/n3185bdddf191',
+  thumb: 'https://assets.st-note.com/production/uploads/images/332466890/rectangle_large_type_2_4c85a4d1d2c60cf21a1d52d1b868858b.jpeg?width=800'
 }, {
-  title: '祖母の手｜受け継がれる時間',
-  date: '2026年5月8日',
-  link: 'https://note.com/mm_photo/n/n84e27d3e8fff',
-  thumb: 'https://assets.st-note.com/production/uploads/images/274149389/rectangle_large_type_2_d601951c2ff05e5a224726cf47e69d5d.jpeg?width=800'
+  title: '寝かしつけと仕事｜両立の現実',
+  date: '2026年10月20日',
+  link: 'https://note.com/mm_photo/n/n881a927af9c5',
+  thumb: 'https://assets.st-note.com/production/uploads/images/326363296/rectangle_large_type_2_f6939addc24cd476a9d722764632b29e.jpeg?width=800'
 }, {
-  title: '兄のあとを歩いた道｜兄妹の距離',
-  date: '2026年4月20日',
-  link: 'https://note.com/mm_photo/n/ned7756aeebd1',
-  thumb: 'https://assets.st-note.com/production/uploads/images/277528580/rectangle_large_type_2_4262b09fa272bdaed4729f5395ebd62f.jpeg?width=800'
+  title: '夕方の灯り｜家庭の時間',
+  date: '2026年10月8日',
+  link: 'https://note.com/mm_photo/n/n5387a5a558b8',
+  thumb: 'https://assets.st-note.com/production/uploads/images/322123848/rectangle_large_type_2_1456644a17ed5e1352e501a7e17aef87.jpeg?width=800'
 }];
 function JournalPage({
   setPage
